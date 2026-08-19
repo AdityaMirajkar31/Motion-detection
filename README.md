@@ -38,20 +38,17 @@ An Arduino-based motion detection system using an IR (Infrared) sensor. Triggers
 
 ### 1. Hardware Wiring
 
-* **BUZZER - ARDUINO**
-  * Anode (+) -> Digital Pin 3
-  * Cathode (-) -> GND
-
-* **GSM - ARDUINO**
-  * RXD -> Digital Pin 11
-  * TXD -> Digital Pin 10
-  * VCC -> 5V
-  * GND -> GND
-
-* **IR SENSOR - ARDUINO** (Using External Power supply)
-  * VCC -> 3.3V
-  * GND -> GND
-  * OUT -> Digital Pin 2
+| Component | Component Pin / Terminal | Arduino / Power Pin |
+| :--- | :--- | :--- |
+| **Buzzer** | Anode (+) | Digital Pin 3 |
+| **Buzzer** | Cathode (-) | GND |
+| **GSM SIM900A** | RXD | Digital Pin 11 |
+| **GSM SIM900A** | TXD | Digital Pin 10 |
+| **GSM SIM900A** | VCC | 5V |
+| **GSM SIM900A** | GND | GND |
+| **IR Sensor** | VCC | 3.3V (External Power) |
+| **IR Sensor** | GND | GND |
+| **IR Sensor** | OUT | Digital Pin 2 |
 
 ### 2. Software Installation
 
